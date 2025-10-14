@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #310e68;
+    background-image: linear-gradient(316deg, #a30a0a 0%, #cec115 74%);
+    font-family: "Epunda Slab", serif;
+}
+
+.navbar{
+    position: fixed;
+    top: 0px;
+    width: 98vw;
+    margin: 20px 10px 0px 10px ;
+    border-radius: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, rgb(110, 90, 25), rgb(219, 211, 222));
+    padding: 1rem;
+    font-size: 1.3rem;
+    z-index: -1;
+}
+.box2 ul{
+    font-size: 1rem;
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+a{
+    text-decoration: none;
+}
