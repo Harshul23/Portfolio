@@ -5,6 +5,36 @@
 }
 body {
   background-color: #310e68;
+  background-image: linear-gradient(316deg, #a30a0a 0%, #cec115 74%);
+  font-family: "Epunda Slab", serif;
+}
+
+.navbar {
+  position: fixed;
+  top: 0px;
+  width: 98vw;
+  margin: 20px 10px 0px 10px;
+  border-radius: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(45deg, rgb(110, 90, 25), rgb(219, 211, 222));
+  padding: 1rem;
+  font-size: 1.3rem;
+  z-index: -1;
+}
+.box2 ul {
+  font-size: 1rem;
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+a {
+  text-decoration: none;
+}
+
+body {
+  background-color: #310e68;
   /* https://grabient.com/HQNgTAHANMAsEFYZjLKBaADMAzARmi2DAE4QZYTDtY8wNswQSY8B2cvXJh4BE+ui6ZMOIA?style=angularSwatches&steps=15&angle=210 */
 
   /* https://grabient.com/HQBgrAzANKAsAcMT0cAjLAnDNYDsOsATDEUSKWicGWlBMHmtA3kS8AGybShgVpQIAUIoggA?style=linearSwatches&steps=13&angle=90 */
@@ -223,32 +253,34 @@ button,
 }
 .skill-bar {
   height: 120px;
-
 }
-.progress-bar{
-   height: 2vh;
-    width:83vh;
-    background-image: linear-gradient(to bottom, rgba(255, 0, 0, 0), rgba(249, 41, 9, 0.939));
-    border-radius: 10px;
+.progress-bar {
+  height: 2vh;
+  width: 83vh;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 0, 0, 0),
+    rgba(249, 41, 9, 0.939)
+  );
+  border-radius: 10px;
 }
-.html{
-    animation: fillhtml 1s ease forwards;
+.html {
+  animation: fillhtml 1s ease forwards;
 }
-.js{
-    animation: fillhtml 1s ease forwards;
+.js {
+  animation: fillhtml 1s ease forwards;
 }
-.java{
-    animation: fillhtml 1s ease forwards;
+.java {
+  animation: fillhtml 1s ease forwards;
 }
-.python{
-    animation: fillhtml 1s ease forwards;
+.python {
+  animation: fillhtml 1s ease forwards;
 }
 @keyframes fillhtml {
-    0%{
-        width: 0%;
-    }
-    100%{
-        width: 90%;
-    }
-    
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 90%;
+  }
 }
